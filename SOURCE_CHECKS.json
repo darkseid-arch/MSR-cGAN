@@ -1,0 +1,19 @@
+{
+  "python_files_parsed": 15,
+  "configs_checked": 4,
+  "gpu_commands_checked": 3,
+  "errors": [],
+  "passed": true,
+  "project_modules_imported": false,
+  "model_execution": false,
+  "gpu_execution": false,
+  "javascript_syntax": "passed; Node --check",
+  "viewer_browser_checked": true,
+  "real_samples_embedded": 8,
+  "all_real_sample_switches_checked": true,
+  "prediction_panel_remains_empty": true,
+  "figure_reference_metrics_disabled": true,
+  "training_executed": false,
+  "inference_executed": false,
+  "runtime_checks_executed": false
+}
