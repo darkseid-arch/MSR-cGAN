@@ -1,0 +1,32 @@
+{
+  "repository": "MSR-cGAN",
+  "default_device": "cuda:0",
+  "precision_default": "fp32",
+  "batch": 2,
+  "size": 256,
+  "status": "Static source review only; model/GPU execution was not performed.",
+  "commands": {
+    "train": [
+      "run.py",
+      "train",
+      "--config",
+      "{root}/gpu_config.json"
+    ],
+    "validate": [
+      "run.py",
+      "evaluate",
+      "--size",
+      "256",
+      "--overlap",
+      "64"
+    ],
+    "predict": [
+      "run.py",
+      "predict",
+      "--size",
+      "256",
+      "--overlap",
+      "64"
+    ]
+  }
+}

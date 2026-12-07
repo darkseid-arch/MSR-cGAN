@@ -1,0 +1,87 @@
+{
+  "generator": {
+    "in_channels": 3,
+    "base_channels": 64,
+    "recurrent_steps": 2,
+    "attention_groups": 3,
+    "attention_kernels": [
+      3,
+      5,
+      7
+    ],
+    "noise_std": 0.0,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "discriminator": {
+    "in_channels": 3,
+    "base_channels": 64,
+    "norm_groups": 8,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "data": {
+    "train": "data/inria/manifests/train.json",
+    "val": "data/inria/manifests/val.json",
+    "test": null,
+    "channels": [
+      0,
+      1,
+      2
+    ],
+    "image_scale": 255,
+    "foreground_values": [
+      255
+    ],
+    "background_values": [
+      0
+    ],
+    "ignore_values": [],
+    "crop_size": 256,
+    "patches_per_scene": 1,
+    "horizontal_flip": true,
+    "vertical_flip": false,
+    "translation_pixels": 0
+  },
+  "training": {
+    "output": "artifacts/gpu",
+    "epochs": 200,
+    "batch_size": 2,
+    "workers": 0,
+    "seed": 42,
+    "precision": "fp32",
+    "lr": 0.0001,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "schedule": "constant_then_exponential",
+    "constant_epochs": 150,
+    "gamma": 0.95,
+    "step_size": 15,
+    "l1_weight": 100.0,
+    "feature_matching_weight": 0.0,
+    "clip_grad": 1.0,
+    "update_order": "epoch"
+  },
+  "validation": {
+    "mode": "tile",
+    "size": 256,
+    "overlap": 64,
+    "threshold": 0.5
+  }
+}

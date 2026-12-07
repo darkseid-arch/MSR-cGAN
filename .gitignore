@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+artifacts/
+data/
+*.pt
+*.pth
+*.ckpt
+*.tmp
+.DS_Store
